@@ -15,5 +15,5 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/purvikkp" target="blank"><img align="center" src="https://commons.wikimedia.org/wiki/File:X_logo.jpg" alt="purvikkp" height="30" width="40" /></a>
+<a href="https://twitter.com/purvikkp" target="blank"></a>
 </p>
