@@ -1,7 +1,7 @@
 <h1 align="center">Hi I'm Purvi</h1>
 <h3 align="center">Design engineer, learning ML</h3>
 
-- making designs that scale [contra](https://contra.com/purvikkp/work)
+- making designs that scale [contact at contra](https://contra.com/purvikkp/work)
 
 - I’m currently learning **Machine Learning**
 
